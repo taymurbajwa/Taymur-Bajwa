@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taymur Bajwa, SQA Engineer</title>
+<meta name="claude:search" content="Software QA portfolio of Taymur Bajwa, an SQA engineer in Lahore. It shows testing experience, project summaries, skills, a sample test case and contact details, laid out like a clean test report.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fb;--card:#fff;--ink:#14213d;--mute:#526079;--line:#d5dcea;--accent:#1f3a6e;--pass:#13734a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1626;--card:#172036;--ink:#e8edf7;--mute:#a3b0c9;--line:#2b3754;--accent:#9db8f0;--pass:#62d39f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1626;--card:#172036;--ink:#e8edf7;--mute:#a3b0c9;--line:#2b3754;--accent:#9db8f0;--pass:#62d39f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 18px 48px}
+h1{font-size:clamp(2.4rem,11vw,4rem);line-height:1.05;margin:24px 0 8px;color:var(--accent)}
+h2{margin:44px 0 12px;font-size:1.4rem;border-bottom:2px solid var(--accent);padding-bottom:6px;color:var(--accent)}
+h3{margin:0;font-size:1.05rem}
+a{color:var(--accent)}
+ul{padding-left:18px;margin:8px 0 0}
+p{margin:8px 0}
+.mute{color:var(--mute)}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+.tablewrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:6px}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:.9rem}
+td,th{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.status{font-weight:700;color:var(--mute);white-space:nowrap}
+.status.ok{color:var(--pass)}
+button{margin-top:10px;font:inherit;font-weight:500;background:var(--accent);color:var(--bg);border:0;border-radius:6px;padding:10px 18px;cursor:pointer}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:500;padding:10px 18px;border-radius:6px}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent);padding:8.5px 16.5px}
+</style>
+</head>
+<body>
+<main>
+<h1>Taymur Bajwa</h1>
+<p><strong>Software Quality Assurance Engineer in Lahore, with 3+ years of experience.</strong></p>
+<p>I test web and mobile applications across the full testing life cycle in Agile teams, with a focus on payments, regulatory and data-driven systems.</p>
+<p class="cta"><a class="btn" href="Taymur_Bajwa_SQA_CV.pdf" download>Download CV</a><a class="btn alt" href="https://linkedin.com/in/taymur-bajwa-b19730214" target="_blank" rel="noopener">LinkedIn</a><a class="btn alt" href="mailto:taymur.bajwabajwa123456@gmail.com">Email me</a></p>
+
+<h2>Experience highlights</h2>
+<ul>
+<li>Wrote 200+ test cases for a product authentication platform.</li>
+<li>Reported 50+ defects at El-Grocer, testing on Android and iOS.</li>
+<li>Tested 20+ API endpoints in Postman for a business registration portal.</li>
+</ul>
+
+<h2>Work history</h2>
+<article><h3>SQA Engineer, El-Grocer</h3><p class="mute">January 2025 to June 2026</p><ul><li>Tested a UAE grocery ordering app, from browsing and checkout to delivery tracking.</li><li>Verified payments, promo codes and order totals, and ran regression on new builds.</li></ul></article>
+<article><h3>SQA Engineer, Techlogix, Lahore</h3><p class="mute">November 2021 to March 2024</p><ul><li>Tested client projects in regulation, banking payments and brand protection.</li><li>Validated data with SQL and tracked defects to closure in Jira.</li></ul></article>
+
+<h2>Projects</h2>
+<article><h3>DigiTrax: digital authentication and product traceability</h3>
+<ul><li>Test cases for program setup, products, locations, imports, digital codes and incident management.</li><li>QR scanning and app-less consumer authentication flows on mobile.</li></ul></article>
+<article><h3>Meezan Bank: Raast instant payments</h3>
+<ul><li>Alias registration, OTP handling, transfers by ID and IBAN, and payee management.</li><li>Test execution on Android and iOS.</li></ul></article>
+<article><h3>SECP: business registration portal (UAT)</h3>
+<ul><li>Sign-up, login, password reset, company name reservation, incorporation and data migration.</li></ul></article>
+
+<h2>Sample test cases</h2>
+<p class="mute">Shortened from DigiTrax 2.0 cases in modules assigned to me. The button only simulates a run.</p>
+<h3 style="margin:20px 0 8px">DigiTrax: Geofence setup</h3>
+<div class="tablewrap"><table>
+<tr><th>Test case ID</th><th>Pre-condition</th><th>Test step</th><th>Expected result</th><th>Status</th></tr>
+<tr><td>Add-Geofence-01</td><td>Logged in with Add Geofence privilege</td><td>Fill all mandatory fields and submit</td><td>New geofence appears at the top of the list with the entered details</td><td class="status">Not run</td></tr>
+<tr><td>Add-Geofence-03</td><td>Logged in with Add Geofence privilege</td><td>Enter a name longer than 20 characters</td><td>Field is highlighted for exceeding the limit</td><td class="status">Not run</td></tr>
+<tr><td>Add-Geofence-04</td><td>Logged in with Add Geofence privilege</td><td>Enter non-alphanumeric text in the name</td><td>Field is highlighted as alphanumeric only</td><td class="status">Not run</td></tr>
+<tr><td>Add-Geofence-05</td><td>Logged in with Add Geofence privilege</td><td>Upload a map file that is not KML</td><td>An error is shown and the file is not uploaded</td><td class="status">Not run</td></tr>
+</table></div>
+<h3 style="margin:20px 0 8px">SECP login (UAT)</h3>
+<p class="mute">From the UAT suite of a project I tested.</p>
+<div class="tablewrap"><table>
+<tr><th>Test case ID</th><th>Pre-condition</th><th>Test step</th><th>Expected result</th><th>Status</th></tr>
+<tr><td>L-03</td><td>Registered user on the login page</td><td>Enter wrong login details three times in a row</td><td>User has to go through the forgot password flow</td><td class="status">Not run</td></tr>
+</table></div>
+<h3 style="margin:20px 0 8px">Meezan Bank: Raast transfer by IBAN</h3>
+<div class="tablewrap"><table>
+<tr><th>Test case ID</th><th>Pre-condition</th><th>Test step</th><th>Expected result</th><th>Status</th></tr>
+<tr><td>Raast Payments-15</td><td>User is logged in to the mobile banking app and has a bank account</td><td>Enter an invalid IBAN for a new transfer</td><td>A pop-up says the IBAN is not found, with Help and Try Again options</td><td class="status">Not run</td></tr>
+</table></div>
+<button id="run">Run samples</button>
+
+<h2>Skills</h2>
+<p><strong>Testing:</strong> manual, functional, regression, smoke, exploratory, system integration, UAT, mobile, cross-browser, usability, performance</p>
+<p><strong>API and data:</strong> REST API testing, Postman, Swagger, SQL Server, PostgreSQL, MySQL, Cosmos DB</p>
+<p><strong>Automation (basic):</strong> Selenium with Java, Playwright, Python, JavaScript</p>
+<p><strong>Tools:</strong> Jira, Confluence, Git, Apache JMeter</p>
+<p><strong>CI/CD:</strong> Jenkins</p>
+<p><strong>AI:</strong> Claude for test case design, test data and defect reports</p>
+
+<h2>Education and learning</h2>
+<p>BS Computer Science, University of Central Punjab (2017–2021), CGPA 3.62</p>
+<p><strong>Certifications:</strong></p>
+<ul><li>Postman: The Complete Guide, REST API Testing (Udemy)</li><li>Selenium WebDriver with Java, Basics to Advanced and Frameworks</li><li>SQL Basics for Beginners</li></ul>
+<p>Independent learning, July 2026 to present</p>
+
+<h2>Contact</h2>
+<p>Open to software QA, manual testing and UAT roles.</p>
+<p><a href="mailto:taymur.bajwabajwa123456@gmail.com">taymur.bajwabajwa123456@gmail.com</a></p>
+<p><a href="tel:+923124121301">0312 4121301</a></p>
+</main>
+<script>
+document.getElementById('run').addEventListener('click',function(){
+  var cells=document.querySelectorAll('.status');
+  var done=cells[0].classList.contains('ok');
+  cells.forEach(function(c){c.classList.toggle('ok',!done);c.textContent=done?'Not run':'Pass'});
+  this.textContent=done?'Run samples':'Reset';
+});
+</script>
+</body>
+</html>
